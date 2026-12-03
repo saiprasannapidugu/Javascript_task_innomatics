@@ -1,0 +1,50 @@
+#card{
+    height: 350px;
+    width: 270px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-top: 20px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+#card:hover{
+    box-shadow: 10px 10px 5px rgb(92, 89, 89);
+    transform: scale(1.05);
+}
+#card img{
+    height: 100%;
+    width: 100%;
+    border-radius: 7px; 
+    
+}
+
+#card h1{
+    font-size: 150px;
+    position: absolute;
+    bottom: 5px;
+    /* left:5px; */
+    color: black;
+    -webkit-text-stroke: 1px white;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+@media screen and (max-width:1024px){
+    #card{
+        width: 220px;
+        height: 300px;
+    }
+    #card{
+        font-size: 120px;
+    }
+}
+
+@media screen  and (max-width:400px){
+    #card{
+        width: 130px;
+        height: 200px;
+    }
+    #card h1{
+        font-size: 70px;
+    }
+}
