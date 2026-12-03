@@ -1,0 +1,41 @@
+#offers-conatiner{
+    height: 300px;
+    width: 1300px;
+    background-color: #3e2c21;
+    color: white;
+    padding-top: 40px;
+    margin-top: 60px;
+    border-radius: 20px;
+    display: flex;
+    gap:720px;
+}
+.offers{
+    display: flex;
+    justify-content: center;
+}
+#code{
+    border: 2px dashed burlywood;
+    color: burlywood;
+    height: 60px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+#leftdata{
+    margin-bottom: 10px;
+}
+
+#Rightdata{
+    height: 150px;
+    width: 150px;
+    background-color: orangered;
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 30px;
+    transition: all 0.6 ease;
+}
+#Rightdata:hover{
+    transform: scale(1.05);
+}
