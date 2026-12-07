@@ -1,0 +1,19 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    padding-top: 20px;
+}
+button{
+    background-color: rgb(228, 66, 7);
+    height: 40px;
+    width: 100px;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    margin: 20px;
+}
