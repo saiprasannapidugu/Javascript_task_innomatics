@@ -1,0 +1,53 @@
+#container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,rgb(30, 28, 28),rgb(82, 37, 37));
+    font-family: Arial, Helvetica, sans-serif;
+}
+#heading{
+    background-color: red;
+    color: white;
+    width: 400px;
+    font-family: 'Rye', cursive;
+    text-align: center;
+
+}
+#count{
+    color: white;
+}
+#maincard{
+    height: 650px;
+    width: 450px;
+    background-color: black;
+    border: 1px solid gray;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+
+}
+#maincard:hover{
+    transform: scale(1.05);
+}
+#btn1{
+    background-color: goldenrod;
+}
+#btn2{
+    background-color: red;
+    color: white;
+}
+#maincard button{
+    height: 60px;
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.3s ease;
+}
+#maincard button:hover{
+    transform: scale(1.05);
+    background-color: rgb(13, 95, 122);
+}
