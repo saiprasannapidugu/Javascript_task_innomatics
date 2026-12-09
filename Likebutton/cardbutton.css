@@ -1,0 +1,45 @@
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#maincard{
+    background-color: rgb(37, 34, 34);
+    height: 590px;
+    width: 350px;
+    border-radius: 15px;
+    color: white;
+    transition: all 0.3s ease;
+}
+#maincard:hover{
+    transform: scale(1.05);
+}
+#head{
+    display: flex;
+    gap:20px;
+    padding-top: 10px;
+    padding-left: 25px;
+}
+#head img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+#movie{
+    height: 400px;
+    width: 100%;
+}
+#like{
+    display: flex;
+}
+#like button{
+   background-color: rgb(37, 34, 34);
+   border: none;
+   font-size: 25px;
+   padding-left: 20px;
+}
+#caption{
+    padding-left: 30px;
+   
+}
